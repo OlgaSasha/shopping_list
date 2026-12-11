@@ -1,0 +1,11 @@
+.footer {
+
+    background: linear-gradient(90deg, rgba(212, 252, 121, 1) 0%, rgba(150, 230, 161, 1) 50%, rgba(0, 0, 0, 1) 100%);
+    color: #1e293b;
+    text-align: center;
+    width: 100%;
+    padding: 20px 0;
+    font-weight: 500;
+}
+
+
