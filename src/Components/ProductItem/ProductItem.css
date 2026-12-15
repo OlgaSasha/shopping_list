@@ -21,20 +21,15 @@
 .product_item:hover {
     background-color: #f0fdf9;
     border-color: #bbf7d0;
+    box-shadow: 0 4px 12px rgba(134, 239, 172, 0.25);
+    transform: translateY(-2px);
 }
 
 .product_item:not(:last-child) {
     margin-bottom: 10px;
 }
 
-.product_item:hover {
-    background-color: #f0fdf9;
-    border-color: #bbf7d0;
-}
 
-.product_item:not(:last-child) {
-    margin-bottom: 10px;
-}
 .product_item__label {
     display: flex;
     align-items: center;

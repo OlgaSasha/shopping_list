@@ -3,6 +3,7 @@
     width:100%;
     background: linear-gradient(90deg,rgba(212, 252, 121, 1) 0%, rgba(150, 230, 161, 1) 50%, rgba(0, 0, 0, 1) 100%);
     padding: 20px 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     display: flex;
      justify-content: space-between;
     align-items: center;
