@@ -9,7 +9,12 @@ interface IProductItemProps {
 function ProductItem({ name }: IProductItemProps) {
     return (
         <li className="product_item">
-            {name}
+            <label className= "product_item__label">
+                <input type ="checkbox"  />
+                <span> {name}</span>
+            </label>
+
+
         </li>
     )
 }

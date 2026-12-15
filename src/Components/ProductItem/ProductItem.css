@@ -9,15 +9,15 @@
     border: 1px solid #f1f5f9;
     transition: transform 0.15s ease;
     cursor: pointer;
-
-
     width: 200px;
     text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
 }
-
+.product_item:active {
+    transform: scale(0.96);
+}
 .product_item:hover {
     background-color: #f0fdf9;
     border-color: #bbf7d0;
@@ -34,4 +34,11 @@
 
 .product_item:not(:last-child) {
     margin-bottom: 10px;
+}
+.product_item__label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    cursor: pointer;
 }
