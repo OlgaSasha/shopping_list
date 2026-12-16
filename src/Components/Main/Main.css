@@ -22,8 +22,8 @@
 .main{
     padding: 20px 40px;
     background: linear-gradient(135deg, #f6f6e1 0%, #eef6e6 100%);
-flex: 1;
- display: flex;
+    flex: 1;
+    display: flex;
     justify-content: space-between;
     align-items: flex-start;
 }
@@ -63,9 +63,7 @@ flex: 1;
     flex-direction: column;
     gap: 8px;
 }
-.price_block {
 
-}
 
 .price {
     color: #16a34a;

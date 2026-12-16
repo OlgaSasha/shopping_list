@@ -66,19 +66,56 @@
 .header__items:hover{
     color: #8fcc12;
 }
-.btn {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    background-color: #b0fa05;
 
-    font-size: 20px;
+.header_btn {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+
+.header_btn button {
+    min-width: 180px;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 5px;
+    font-size: 16px;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    font-family: "Montserrat", sans-serif;
 }
+
+
+.btn_cart {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    backdrop-filter: blur(8px);
+}
+
+.btn_cart:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+.btn {
+    background-color: #b0fa05;
+    color: #0f172a;
+    border-color: #b0fa05;
+}
+
 .btn:hover {
     background-color: #56f00f;
+    transform: translateY(-2px);
 }
 
 .logo{

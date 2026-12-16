@@ -15,8 +15,11 @@ function Header() {
                 <a className="header__items active" href="/">Корзина</a>
                 <img src={shopping_cart} alt="Корзина" className="header_cart" />
             </div>
+            <div className="header_btn">
+                <button className="btn_cart">Добавить в корзину</button>
+                <button className="btn">Заказать</button>
+            </div>
 
-            <button className="btn">Заказать</button>
         </div>
     )
 }
