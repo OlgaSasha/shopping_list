@@ -1,4 +1,5 @@
 import "./Header.css";
+import shopping_cart from "../../assets/shopping_cart.svg"
 
 
 function Header() {
@@ -12,6 +13,7 @@ function Header() {
                 <a className="header__items" href="/">Контакты</a>
                 <a className="header__items" href="/">О нас</a>
                 <a className="header__items active" href="/">Корзина</a>
+                <img src={shopping_cart} alt="Корзина" className="header_cart" />
             </div>
 
             <button className="btn">Заказать</button>

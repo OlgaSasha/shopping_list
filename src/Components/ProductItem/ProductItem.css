@@ -33,7 +33,10 @@
 .product_item__label {
     display: flex;
     align-items: center;
+
     gap: 10px;
     width: 100%;
     cursor: pointer;
+
 }
+

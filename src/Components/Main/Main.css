@@ -63,12 +63,18 @@ flex: 1;
     flex-direction: column;
     gap: 8px;
 }
+.price_block {
 
+}
 
 .price {
     color: #16a34a;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
 }
 
 .shopping_list-item{

@@ -27,6 +27,10 @@
     transition: color 0.3s;
 }
 
+.header_cart{
+    width: 30px;
+    height: 30px;
+}
 
 .header__items::after {
     content: '';
