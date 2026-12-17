@@ -9,6 +9,10 @@ function Main (){
             <div className="main_block">
                 <h2 className="title">Список покупок</h2>
                 <ul className="main_list">
+                    <div className = "choose_btn-box">
+                        <button className=" choose_btn">Выбрать все</button>
+                    </div>
+
                    <ProductItem name = "Кофе" />
                     <ProductItem name = "Сахар" />
                     <ProductItem name = "Молоко" />
