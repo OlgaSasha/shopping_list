@@ -16,7 +16,7 @@ function Header() {
                 <img src={shopping_cart} alt="Корзина" className="header_cart" />
             </div>
             <div className="header_btn">
-                <button className="btn_cart">Добавить в корзину</button>
+                <button className="btn_cart" onClick={() => alert("Личный кабинет в разработке)))")}>Личный кабинет</button>
                 <button className="btn">Заказать</button>
             </div>
 
